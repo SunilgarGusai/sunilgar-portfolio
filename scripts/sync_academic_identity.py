@@ -359,6 +359,8 @@ def render_cv_publications(data: dict) -> str:
                 if item["status"] == "under_review"
                 else rf"{prefix} \emph{{{venue}}}."
             )
+            if item.get("cv_revision_submitted"):
+                statement = rf"Revision submitted to \emph{{{venue}}}; editorial decision pending."
             lines += [
                 rf"\entry*[{item['year']}]%",
                 rf"\textbf{{{latex_escape(item['title'])}}}.\par",
@@ -410,6 +412,15 @@ def render_cv_responsibilities(data: dict) -> str:
 def render_cv_open_research(data: dict) -> str:
     selected = [x for x in data["research_programmes"] if x["visibility"]["cv"]]
     titles = "; ".join(rf"\textbf{{{latex_escape(x['title'])}}}" for x in selected)
+    companions = "; ".join(
+        rf"\href{{https://github.com/SunilgarGusai/{x['repository']}/releases/tag/{x['version']}}}{{{latex_escape(x['label'])}}}"
+        for x in data.get("data_companions", [])
+    )
+    companion_entry = (
+        "\\entry*[Data releases]%\n"
+        f"Public data, figures and numerical checks: {companions}.\n\n"
+        if companions else ""
+    )
     return (
         "\\begin{rubric}{Open Research and Reproducibility}\n\n"
         "\\entry*[Portfolio]%\n"
@@ -418,6 +429,7 @@ def render_cv_open_research(data: dict) -> str:
         "network resilience, molecular and biomolecular graphs, and reliable scientific machine learning.\n\n"
         "\\entry*[Selected]%\n"
         f"Representative open projects include {titles}.\n\n"
+        f"{companion_entry}"
         "\\entry*[Practice]%\n"
         "Repositories emphasize executable workflows, validation checks, frozen outputs, provenance, "
         "figure/table regeneration, negative-result retention, and explicit claim boundaries.\n\n"

@@ -1,6 +1,6 @@
 # Dr. Sunilgar L. Gusai — Academic Research Portfolio
 
-This repository hosts the public academic research website of **Dr. Sunilgar L. Gusai**, **Assistant Professor of Mathematics** and **Program Head, Data Science Programs** at Marwadi University, Rajkot.
+This repository hosts the public academic research website of **Dr. Sunilgar L. Gusai**, **Assistant Professor of Mathematics** and **Program Head, Data Science Programs** at the Faculty of Computer Applications, Marwadi University, Rajkot.
 
 The portfolio presents one connected research programme spanning **graph theory and formal methods**, **networked systems and resilience**, **molecular and biomolecular graphs**, and **reliable scientific AI and evidence**.
 
@@ -17,7 +17,7 @@ The public research programme is organised around four connected directions:
 3. **Molecular & Biomolecular Graphs** — QSAR, representation degeneracy, residue-contact networks, mutation geometry and protein stability.
 4. **Reliable Scientific AI & Evidence** — distribution shift, calibration, conformal prediction, scientific-rule gating, evidence consistency and reproducible decision analysis.
 
-## Nine public research programmes
+## Nine featured public research programmes
 
 ### Newest public programme
 - [Operation-Marked Eccentricity-Weighted Route Spectra](https://github.com/SunilgarGusai/operation-marked-route-spectra)
@@ -34,6 +34,13 @@ The public research programme is organised around four connected directions:
 - [Applicability-Gated Molecular AI](https://github.com/SunilgarGusai/applicability-gated-molecular-ai)
 - [Calibration Transfer of Conformal Prediction](https://github.com/SunilgarGusai/PAPER-JCMM-reproducibility)
 
+### Data and numerical reproducibility companions
+
+- [Lexicographic Elective Repair and Cumulative Recourse under Successive Capacity Shocks](https://github.com/SunilgarGusai/Elective-Repair-Reproducibility/releases/tag/v1.0.1)
+- [Cost-Aware Information Acquisition for Certifiably Robust Multi-Criteria Decisions](https://github.com/SunilgarGusai/Robust-MCDM-Information-Acquisition/releases/tag/v1.0.1)
+
+These public releases provide data, figures and numerical checks. They are not journal publications.
+
 ## Public research explainers
 
 - [Vertex Eccentricity Labeled Energy — definition and worked example](research/vertex-eccentricity-labeled-energy.html)
@@ -42,14 +49,14 @@ The public research programme is organised around four connected directions:
 ## Recent scholarly milestones
 
 - **Edge Failure Sensitivity of Wiener and Harary Indices in Classical Network Graphs** — *International Journal of Scientific Development and Research*, 11(9), b394–b402, 2026. DOI: https://doi.org/10.56975/ijsdr.v11i9.311920
-- **Explainable Machine Learning for Real-Time Cyber Threat Detection: An Intelligent Framework for Adaptive Information Security** — accepted for publication in *Computer and Decision Making (COMDEM)*, Manuscript ID CDM_121, 30 September 2026.
+- **Explainable Machine Learning for Real-Time Cyber Threat Detection: An Intelligent Framework for Adaptive Information Security** — published in *Computer and Decision Making: An International Journal*, 3(5S), 89–102, 3 October 2026. [Publisher record](https://comdem.org/index.php/comdem/article/view/18726).
 - **Eccentricity-Based Bounds for the Spectral Radius of Graph Matrices** — *International Journal of Science and Research*, 15, 681–686, 2026.
 - **On Vertex Eccentricity Labeled Energy of a Graph** — *International Journal of Basic and Applied Sciences*, 14(4), 339–350, 2025. DOI: https://doi.org/10.14419/qtfv0860
 
 ## Academic leadership
 
 - **Program Head, Data Science Programs**, Marwadi University.
-- **Area Chair — Advanced Computing**, Department of AI/ML/DS.
+- **Area Chair — Advanced Computing**.
 - **Assistant Professor of Mathematics**, Faculty of Computer Applications.
 - Academic coordination, timetable operations, curriculum contribution, examinations, mentoring, industrial exposure and institutional quality work.
 

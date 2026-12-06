@@ -3,7 +3,7 @@
 **Assistant Professor of Mathematics · Program Head, Data Science Programs · Ph.D.**  
 **Graph Theory · Networked Systems · Molecular & Biomolecular Graphs · Reliable Scientific AI**
 
-I am a mathematics and computational researcher at **Marwadi University, Rajkot**, working from rigorous graph-theoretic structure to reproducible scientific evidence in networks, molecular systems, biomolecular graphs and data-driven decision problems.
+I am a mathematics and computational researcher at the **Faculty of Computer Applications, Marwadi University, Rajkot**, working from rigorous graph-theoretic structure to reproducible scientific evidence in networks, molecular systems, biomolecular graphs and data-driven decision problems.
 
 [Academic Portfolio](https://sunilgargusai.github.io/sunilgar-portfolio/) · [Latest CV](https://sunilgargusai.github.io/sunilgar-portfolio/assets/CV_DR_Sunilgar_L_Gusai.pdf) · [ORCID](https://orcid.org/0009-0004-0739-4812) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=60059223900) · [Institutional Profile](https://marwadiuniversity.irins.org/profile/521348) · [LinkedIn](https://www.linkedin.com/in/dr-sunilgar-l-gusai-431a581a8/)
 
@@ -27,7 +27,9 @@ Conformal prediction · calibration · uncertainty · scientific-rule gating · 
 
 ## Open research ecosystem
 
-**Eight public research programmes** are maintained on GitHub:
+**Nine featured public research programmes** are maintained on GitHub:
+
+- Operation-Marked Eccentricity-Weighted Route Spectra
 
 - Mutation Geodesic Shielding for Protein Stability
 - Assam Road Inspection Benchmark
@@ -38,6 +40,13 @@ Conformal prediction · calibration · uncertainty · scientific-rule gating · 
 - Applicability-Gated Molecular AI
 - Calibration Transfer of Conformal Prediction
 
+### Data and numerical reproducibility companions
+
+- [Lexicographic Elective Repair and Cumulative Recourse under Successive Capacity Shocks](https://github.com/SunilgarGusai/Elective-Repair-Reproducibility/releases/tag/v1.0.1)
+- [Cost-Aware Information Acquisition for Certifiably Robust Multi-Criteria Decisions](https://github.com/SunilgarGusai/Robust-MCDM-Information-Acquisition/releases/tag/v1.0.1)
+
+These public releases provide data, figures and numerical checks. They are not journal publications.
+
 ---
 
 ## Recent scholarly milestones
@@ -47,7 +56,7 @@ Conformal prediction · calibration · uncertainty · scientific-rule gating · 
 [DOI: 10.56975/ijsdr.v11i9.311920](https://doi.org/10.56975/ijsdr.v11i9.311920)
 
 **Explainable Machine Learning for Real-Time Cyber Threat Detection: An Intelligent Framework for Adaptive Information Security**  
-Accepted for publication in *Computer and Decision Making (COMDEM)*, Manuscript ID CDM_121, 30 September 2026.
+Published in *Computer and Decision Making: An International Journal*, 3(5S), 89–102, 3 October 2026. [Publisher record](https://comdem.org/index.php/comdem/article/view/18726).
 
 **On Vertex Eccentricity Labeled Energy of a Graph**  
 Sunilgar Gusai, Vinodray Kaneria, Manoharsinh Jadeja  

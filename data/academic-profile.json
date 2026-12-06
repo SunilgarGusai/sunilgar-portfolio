@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "identity_version": "2026-10-28.1",
-  "updated_on": "2026-10-28",
+  "identity_version": "2026-12-06.1",
+  "updated_on": "2026-12-06",
   "public_identity": {
     "name": "Dr. Sunilgar L. Gusai",
     "primary_title": "Assistant Professor of Mathematics",
@@ -19,7 +19,8 @@
     "profile_leadership_role_ids": [
       "program-head-ds",
       "area-chair-advanced-computing"
-    ]
+    ],
+    "unit": "Faculty of Computer Applications"
   },
   "roles": [
     {
@@ -299,14 +300,14 @@
     {
       "id": "fallible-scientific-rules",
       "title": "Learning When to Trust Fallible Scientific Rules: Applicability-Gated Molecular Property Prediction under Chemical-Space Shift",
-      "status": "under_review",
+      "status": "current_research",
       "year": 2026,
-      "venue": "Artificial Intelligence and Applications",
       "visibility": {
         "cv": true,
         "portfolio": false,
         "github_profile": false
-      }
+      },
+      "note": "Public reproducibility companion available; manuscript not listed as submitted."
     },
     {
       "id": "vele-corona",
@@ -354,19 +355,8 @@
         "cv": true,
         "portfolio": false,
         "github_profile": false
-      }
-    },
-    {
-      "id": "test-bank",
-      "title": "Fault-Tolerant Test-Bank Design under Item Withdrawal: Hall-Type Certificates and Minimum-Cost Reinforcement",
-      "status": "submitted",
-      "year": 2026,
-      "venue": "IAENG International Journal of Applied Mathematics",
-      "visibility": {
-        "cv": true,
-        "portfolio": false,
-        "github_profile": false
-      }
+      },
+      "cv_revision_submitted": true
     },
     {
       "id": "conformal-concrete",
@@ -378,7 +368,8 @@
         "cv": true,
         "portfolio": false,
         "github_profile": false
-      }
+      },
+      "cv_revision_submitted": true
     },
     {
       "id": "sombor-defect",
@@ -397,7 +388,7 @@
       "title": "Mechanisms of Representation Degeneracy and Generalization Limits of Classical Molecular Graph Descriptors in EGFR QSAR",
       "status": "current_research",
       "year": 2026,
-      "note": "Revised manuscript being prepared for resubmission; public reproducibility repository maintained on GitHub.",
+      "note": "Revised manuscript resubmitted; public reproducibility companion available.",
       "visibility": {
         "cv": true,
         "portfolio": false,
@@ -452,7 +443,7 @@
       },
       "short_title": "Mutation Geodesic Shielding",
       "icon": "🧬",
-      "status_label": "Public · Submission-ready"
+      "status_label": "Public · Reproducibility"
     },
     {
       "id": "assam",
@@ -662,6 +653,18 @@
         "portfolio": true,
         "github_profile": true
       }
+    }
+  ],
+  "data_companions": [
+    {
+      "label": "Elective repair",
+      "repository": "Elective-Repair-Reproducibility",
+      "version": "v1.0.1"
+    },
+    {
+      "label": "Robust multi-criteria decisions",
+      "repository": "Robust-MCDM-Information-Acquisition",
+      "version": "v1.0.1"
     }
   ]
 }
